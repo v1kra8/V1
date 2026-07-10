@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Live Wallpapers</string>
+    <string name="fire_wallpaper_label">Fire Flames</string>
+    <string name="fire_wallpaper_description">Animated realistic fire flames live wallpaper</string>
+    <string name="set_live_wallpaper">Set as Live Wallpaper</string>
+    <string name="preview_fire">🔥 Fire Flames (Live)</string>
+    <string name="video_wallpaper_label">My Video</string>
+    <string name="video_wallpaper_description">Your uploaded video, looping as a live wallpaper</string>
+    <string name="photo_wallpaper_label">My Photo</string>
+    <string name="photo_wallpaper_description">Your uploaded photo with a slow zoom/pan animation</string>
+    <string name="upload_photo">📷 Upload Photo</string>
+    <string name="upload_video">🎥 Upload Video</string>
+</resources>
